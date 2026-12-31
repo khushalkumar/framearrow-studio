@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framearrow Studio - AI startup landing pages, live in 5 to 7 days</title>
+<meta name="description" content="Framearrow Studio builds landing pages for early AI and devtool startups in 5 to 7 days. Founding sprint $1,499. Site plus diagram bundle $3,499.">
+<meta property="og:title" content="Framearrow Studio">
+<meta property="og:description" content="AI startup landing pages, live in 5 to 7 days.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Cpath d='M14 14h24v8H22v8h13v8H22v12h-8z' fill='%23f5c518'/%3E%3Cpath d='M34 44l16-16M42 28h8v8' stroke='%232dd4bf' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b1220;--panel:#111a2e;--panel2:#0f1729;--line:#22304d;--text:#eef2f8;--muted:#a7b3c7;--gold:#f5c518;--teal:#2dd4bf;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(45,212,191,.16),transparent 60%),radial-gradient(800px 480px at -10% 10%,rgba(245,197,24,.12),transparent 55%),var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;backdrop-filter:blur(10px);background:rgba(11,18,32,.82);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.02em;color:var(--text);font-size:19px}
+.logo:hover{text-decoration:none}
+.mark{width:34px;height:34px;border-radius:9px;background:#0b1220;border:1px solid var(--line);display:grid;place-items:center;font-weight:900;color:var(--gold)}
+.mark span{color:var(--teal)}
+.navlinks{display:flex;gap:22px;align-items:center;font-size:15px}
+.navlinks a{color:var(--muted)}
+.btn{display:inline-block;background:var(--gold);color:#141414;font-weight:800;padding:13px 22px;border-radius:12px;border:0;cursor:pointer;font-size:16px}
+.btn:hover{text-decoration:none;filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.hero{padding:84px 0 64px;text-align:left}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);border:1px solid rgba(45,212,191,.4);padding:6px 12px;border-radius:999px;margin-bottom:22px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;letter-spacing:-.02em;max-width:820px}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{margin:22px 0 30px;font-size:19px;color:var(--muted);max-width:680px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.note{margin-top:16px;color:var(--muted);font-size:14px}
+section{padding:56px 0}
+h2{font-size:clamp(27px,4vw,38px);letter-spacing:-.015em;margin-bottom:12px}
+.lede{color:var(--muted);max-width:680px;margin-bottom:30px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card.featured{border-color:rgba(245,197,24,.55)}
+.tag{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.price{font-size:38px;font-weight:900;letter-spacing:-.02em}
+.price small{font-size:15px;color:var(--muted);font-weight:600}
+.card p{color:var(--muted);margin:10px 0 16px}
+.card ul{list-style:none}
+.card li{padding:6px 0 6px 24px;position:relative;color:#d7dfec;font-size:15px}
+.card li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:var(--panel2);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.step b{display:block;font-size:17px;margin-bottom:6px}
+.step .day{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.step p{color:var(--muted);font-size:15px;margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.list{list-style:none}
+.list li{padding:7px 0 7px 26px;position:relative;color:#d7dfec}
+.list li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.list.no li:before{content:"×";color:#f08a8a}
+.proof{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.proof a.card{display:block;color:var(--text)}
+.proof a.card:hover{text-decoration:none;border-color:rgba(45,212,191,.55)}
+.proof h3{font-size:19px;margin-bottom:6px}
+.proof p{color:var(--muted);font-size:15px}
+details{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{color:var(--muted);margin-top:10px}
+.contact{background:linear-gradient(135deg,rgba(245,197,24,.14),rgba(45,212,191,.12));border:1px solid var(--line);border-radius:22px;padding:36px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+input,textarea{width:100%;background:#0b1220;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:13px 15px;font-size:16px;font-family:inherit}
+textarea{grid-column:1/-1;min-height:110px;resize:vertical}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:14px}
+@media(max-width:820px){.grid,.steps,.two,.proof,form{grid-template-columns:1fr}.navlinks a:not(.btn){display:none}.hero{padding:56px 0 44px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="mark">F<span>↗</span></span> Framearrow Studio</a>
+<nav class="navlinks"><a href="#offer">Offer</a><a href="#process">Process</a><a href="#proof">Proof</a><a href="#faq">FAQ</a><a class="btn" href="#contact">Book a sprint</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<span class="eyebrow">For early AI and devtool startups</span>
+<h1>AI startup landing pages, <em>live in 5 to 7 days.</em></h1>
+<p class="sub">Your product is ahead of your website. Framearrow turns it into one clear page that explains what you built, proves it, and captures waitlist and demo signups. Fixed scope, fixed price, no agency theatre.</p>
+<div class="cta"><a class="btn" href="#contact">Book the founding sprint</a><a class="btn ghost" href="#proof">See shipped proof</a></div>
+<p class="note">Founding price $1,499 for the first two clients. 50 percent advance books your slot.</p>
+</div>
+
+<section id="offer">
+<h2>Three ways to work with us</h2>
+<p class="lede">Start with the page. Add diagrams that keep explaining your product every week. Keep it maintained without hiring.</p>
+<div class="grid">
+<div class="card featured"><div class="tag">Landing page sprint</div><div class="price">$1,499 <small>founding, then $2,499+</small></div>
+<p>One landing page, designed, built and deployed in 5 to 7 days from kickoff.</p>
+<ul><li>Next.js page, responsive, on your domain</li><li>Copy structure and headline tightening</li><li>Waitlist or demo capture wired up</li><li>Analytics, SEO metadata, social preview</li><li>One diagram visual of your product</li><li>Two revision rounds, handover notes</li></ul></div>
+<div class="card"><div class="tag">Site plus diagrams</div><div class="price">$3,499 <small>founding bundle</small></div>
+<p>The sprint, plus 12 diagram posts over 4 weeks under the founder name.</p>
+<ul><li>Everything in the sprint</li><li>12 source-cited diagram posts</li><li>White-label, your voice, your account</li><li>Site explains it once, diagrams weekly</li></ul></div>
+<div class="card"><div class="tag">Care plan</div><div class="price">$399 <small>per month</small></div>
+<p>Keep the page fast, current and converting after launch. Cancel anytime.</p>
+<ul><li>Hosting, uptime and form checks</li><li>Dependency updates</li><li>One page change or section monthly</li><li>Monthly analytics note</li></ul></div>
+</div>
+</section>
+
+<section id="process">
+<h2>Live in a week, without the agency drag</h2>
+<p class="lede">A tight clock with one decision maker on each side. Asset delays pause the clock, everything else moves.</p>
+<div class="steps">
+<div class="step"><span class="day">Day 0</span><b>Kickoff</b><p>45 minute call. Product, audience, one call to action, assets and access list agreed in writing.</p></div>
+<div class="step"><span class="day">Day 1 to 2</span><b>Structure and design</b><p>Copy structure, hero, proof and FAQ drafted from your material. Design direction for your approval.</p></div>
+<div class="step"><span class="day">Day 3 to 5</span><b>Build</b><p>Page built, form and analytics wired, diagram visual produced, deployed to a preview link.</p></div>
+<div class="step"><span class="day">Day 6 to 7</span><b>Revisions and launch</b><p>Two revision rounds, final QA, live on your domain, handover notes and repo transfer.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Scope, in writing before any money moves</h2>
+<div class="two">
+<div class="card"><div class="tag">In scope</div><ul class="list">
+<li>One landing page with one primary call to action</li><li>Copy structure from your existing material</li><li>Waitlist or demo form wired to your tool</li><li>Analytics, basic SEO, social preview card</li><li>One product diagram visual</li><li>Deployment and handover</li></ul></div>
+<div class="card"><div class="tag">Out of scope</div><ul class="list no">
+<li>Logo and full brand identity</li><li>Multi-page sites and blog migration</li><li>Ecommerce checkout and custom backends</li><li>Copywriting from zero</li><li>Stock photo licensing</li><li>Ongoing edits after handover, that is the care plan</li></ul></div>
+</div>
+<p class="note">Extra pages and extra revision rounds are quoted before work starts, never absorbed silently. 50 percent advance books the slot and is non-refundable once work starts. Balance on delivery.</p>
+</section>
+
+<section id="proof">
+<h2>Proof, not promises</h2>
+<p class="lede">Framearrow is the studio behind DSinBits, a diagram-first publication on production GenAI followed by 3,336 engineers on LinkedIn. These pages were designed, built and deployed in production by the same team.</p>
+<div class="proof">
+<a class="card" href="https://dsinbits.com/subscribe/"><h3>DSinBits Subscribe</h3><p>Newsletter landing page with email capture, proof line, sample issues and FAQ, wired to a live list.</p></a>
+<a class="card" href="https://dsinbits.com/cohort/"><h3>DSinBits Cohort</h3><p>Waitlist page for a paid live cohort, curriculum, pricing and capture form, live in production.</p></a>
+<a class="card" href="https://dsinbits.com/blog/"><h3>DSinBits Blog</h3><p>Article engine with diagram heroes, internal linking and subscribe capture on every post.</p></a>
+<a class="card" href="https://dsinbits.com/checklist/"><h3>Lead magnet delivery</h3><p>Checklist page plus an automated welcome email sent from our own backend on signup.</p></a>
+</div>
+</section>
+
+<section id="faq">
+<h2>Questions founders ask</h2>
+<details><summary>Why so fast?</summary><p>One page, fixed scope, one decision maker each side, and a build process we run every week on our own publication. Speed comes from removing meetings and scope drift, not from cutting quality.</p></details>
+<details><summary>What do you need from us?</summary><p>Your product material, logo and brand basics if they exist, domain access, and one person who can approve within a day. We structure the copy from your material, you do not write from a blank page.</p></details>
+<details><summary>How does payment work?</summary><p>50 percent advance books the slot, balance on delivery before repo or domain handover. International clients pay by bank transfer through our export payment account, invoice and remittance proof provided.</p></details>
+<details><summary>What if we need more than one page?</summary><p>Extra pages are quoted per page before work starts. Many clients launch the landing page first, then add pages under the care plan once the message is proven.</p></details>
+<details><summary>Who owns the site?</summary><p>You do. Code, content and analytics are transferred at handover once the balance is paid. No lock-in, care plan is optional.</p></details>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Book a founding sprint</h2>
+<p class="lede" style="margin-bottom:0">Tell us what you are building and link your current site. We reply with a teardown note, a fixed quote and the next available slot. Two founding slots at $1,499.</p>
+<form id="contactForm">
+<input name="name" placeholder="Your name" required>
+<input name="company" placeholder="Company and website" required>
+<input name="email" type="email" placeholder="Work email" required>
+<input name="timeline" placeholder="When do you need it live?">
+<textarea name="message" placeholder="What does your product do, and what should the page make visitors do?"></textarea>
+<button class="btn" type="submit">Send sprint request</button>
+</form>
+<p class="note">Prefer email? <a href="mailto:kkhushal1531@gmail.com?subject=Framearrow%20sprint%20request">kkhushal1531@gmail.com</a></p>
+</div>
+</section>
+</main>
+<footer><div class="wrap">Framearrow Studio. AI startup landing pages, live in 5 to 7 days. Built by the team behind <a href="https://dsinbits.com/">DSinBits</a>.</div></footer>
+<script>
+document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(this);var body=['Name: '+f.get('name'),'Company: '+f.get('company'),'Email: '+f.get('email'),'Timeline: '+f.get('timeline'),'',''+f.get('message')].join('\n');window.location.href='mailto:kkhushal1531@gmail.com?subject='+encodeURIComponent('Framearrow sprint request - '+f.get('company'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
